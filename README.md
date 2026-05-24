@@ -209,7 +209,7 @@ Open **http://localhost:5173** in your browser.
 
 ---
 
-## Viva Explanation Points
+
 
 ### What is mBERT?
 bert-base-multilingual-cased is a pre-trained transformer model from Google that handles 104 languages. It uses WordPiece tokenization and produces a 768-dimensional CLS (classification) token embedding that captures the semantic meaning of the entire input sequence — both English and Urdu text in our case.
